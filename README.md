@@ -60,3 +60,9 @@ verified; the verified run is a weak frozen-feature model on a subsample;
 no patient IDs exist, so same-patient leakage across the split cannot be
 Not a medical
 device.
+
+---
+
+**Author:** Muhammad Zain Mushtaq — AI/ML Engineer & Data Scientist, Multan, Pakistan
+
+**Portfolio:** [zainmushtaq9.github.io](https://zainmushtaq9.github.io/) · **Project page:** [Brain Tumour Segmentation](https://zainmushtaq9.github.io/projects/brain-tumour-segmentation.html) · **LinkedIn:** [Muhammad Zain Mushtaq](https://www.linkedin.com/in/muhammad-zain-mushtaq-ab54871b2)
