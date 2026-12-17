@@ -1,4 +1,4 @@
-# Brain Tumor Classification — PyTorch 99.7% Test (Custom CNN + ResNet18)
+# Brain Tumor Classification — verified test accuracy 0.8100 (SVM-RBF on HOG) (Custom CNN + ResNet18)
 An ML notebook, with a full 30-cell EDA on
 properties, and a small verified run on frozen handcrafted features — because
 this VM). Full detail: [`REPORT.md`](REPORT.md).
